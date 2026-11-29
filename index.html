@@ -158,7 +158,7 @@ function render(){
  $("progressPercent").textContent=`${Math.round((index+1)/order.length*100)}%`;
  $("progressBar").style.width=`${(index+1)/order.length*100}%`;
  const chapter=q.t==="special"?"FINAL QUESTION":`CHAPTER · ${types[q.t].en}`;
- $("chapter").textContent=chapter+(q.rev?" · 逆方向の質問":"");
+ $("chapter").textContent=chapter;
  $("questionText").textContent=q.q;
  $("likert").classList.toggle("hidden",q.t==="special");
  $("fourChoice").classList.toggle("hidden",q.t!=="special");
